@@ -2,6 +2,7 @@
 - [Guns.lol](https://guns.lol/agistuff)
 - [Home-Seahorse-OS](https://home.seahorse-os.indevs.in)
 - [Seahorse-OS](https://seahorse-os.indevs.in)
+- [Chess.com](https://chess.com)
 <!--
 **AG-82/ag-82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
