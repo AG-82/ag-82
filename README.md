@@ -1,4 +1,5 @@
 ## Hi there 👋
+- [Guns.lol](https://guns.lol/agistuff)
 
 <!--
 **AG-82/ag-82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
